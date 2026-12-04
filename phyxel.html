@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maxim Bondarenco — Phyxel</title>
+<meta name="description" content="Phyxel : une marketplace phygitale B2B imaginée, testée et présentée en une semaine, en groupe.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/project.css">
+<link rel="stylesheet" href="css/mobile.css">
+<style>
+:root { --accent:#6F8BEF; --font-title:'Bricolage Grotesque', sans-serif; --num-fill:rgba(111,139,239,0.25); --tag-bg:rgba(111,139,239,0.14); --tag-bd:rgba(111,139,239,0.38); --tag-ink:#d3dcff; --fact-bg:rgba(111,139,239,0.16); --fact-bd:rgba(111,139,239,0.4); --hyp-bg:#0D58C6; }
+.px-frame { position: relative; }
+.px-frame iframe { background: #0a1030; }
+.px-load { position: absolute; inset: 0; background: #0a1030; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; text-align: center; transition: opacity .6s ease, visibility .6s; }
+.px-load.off { opacity: 0; visibility: hidden; pointer-events: none; }
+.px-load-logo { font-family: var(--font-title); font-size: 34px; font-weight: 700; letter-spacing: -0.02em; }
+.px-load-bar { width: 160px; height: 4px; border-radius: 2px; background: rgba(255,255,255,0.12); overflow: hidden; }
+.px-load-bar i { display: block; width: 40%; height: 100%; border-radius: 2px; background: #6F8BEF; animation: pxLoad 1.2s ease-in-out infinite; }
+@keyframes pxLoad { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+.px-load-txt { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,0.6); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="page-bg" aria-hidden="true" style="background:#070b1c">
+    <img src="assets/img/phyxel.webp" alt="" style="object-position:50% 50%;filter:blur(26px) saturate(1.05)">
+    <div class="veil" style="background:linear-gradient(180deg, rgba(8,12,30,0.72) 0%, rgba(8,12,30,0.86) 100%)"></div>
+    <div class="tint" style="background:radial-gradient(ellipse 55% 45% at 15% 10%, rgba(13,88,198,0.22) 0%, rgba(13,88,198,0) 70%), radial-gradient(ellipse 45% 40% at 85% 60%, rgba(111,139,239,0.12) 0%, rgba(111,139,239,0) 70%)"></div>
+  </div>
+
+  <div class="topbar-wrap">
+    <nav class="topbar glass" aria-label="Navigation">
+      <a class="tb-back" href="index.html?p=5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg> Retour</a>
+      <div class="tb-title"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg> <span class="tb-me">Maxim Bondarenco · </span>Phyxel</div>
+      <a class="tb-next" href="harmony.html"><span class="m-hide">Projet suivant</span><span class="m-only">Suivant</span> <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+    </nav>
+  </div>
+
+  <main class="wrap">
+    <section class="pj-hero-col">
+      <div class="pj-hero-row">
+        <div class="l">
+          <div class="pj-eyebrow hin" style="animation-delay:.1s"><img src="assets/img/phyxel-icone.webp" alt=""><span class="kicker">Projet d’école · En groupe</span></div>
+          <h1 class="hin" style="margin:0;font-family:var(--font-title);font-size:clamp(56px, 7.4vw, 108px);font-weight:700;letter-spacing:-0.045em;line-height:0.9;animation-delay:.2s">phyxel<svg viewBox="0 0 54 54" aria-hidden="true" style="display:inline-block;width:0.34em;height:0.34em;margin-left:0.06em;vertical-align:0.02em"><rect x="19" y="0" width="16" height="54" fill="#ffffff"></rect><rect x="9" y="9" width="36" height="36" fill="#ffffff"></rect><rect x="0" y="19" width="54" height="16" fill="#ffffff"></rect></svg></h1>
+        </div>
+        <div class="r">
+          <p class="pj-lead hin" style="animation-delay:.35s">Une <strong>marketplace phygitale B2B</strong> qui connecte les marques nées en ligne avec des lieux physiques, pop-up stores et showrooms, pour tester la vente en boutique. Un projet d’école fictif : imaginé, prototypé et testé, mais pas lancé.</p>
+        </div>
+      </div>
+      <div class="browser hin" style="animation-delay:.5s;background:#0a1030;box-shadow:0 40px 100px rgba(0,0,0,0.55), 0 0 140px rgba(111,139,239,0.12)"><div class="browser-bar"><div class="browser-dots"><span style="background:#ff5f57"></span><span style="background:#febc2e"></span><span style="background:#28c840"></span></div><div class="browser-url">phyxel.vercel.app</div><a class="browser-open" href="https://phyxel.vercel.app/" target="_blank" rel="noopener" style="background:#6F8BEF;color:#0a1030">Ouvrir le site <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"></path></svg></a></div><div class="px-frame"><iframe title="Prototype Phyxel" src="https://phyxel.vercel.app/"></iframe>
+        <div class="px-load" aria-live="polite">
+          <div class="px-load-logo">phyxel<span style="color:#6F8BEF">.</span></div>
+          <div class="px-load-bar"><i></i></div>
+          <div class="px-load-txt">Le site se charge…<br>Encore quelques secondes.</div>
+        </div></div></div>
+      <div class="scroll-hint hin" style="animation-delay:.7s;"><span class="bob"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></span>Le site est navigable ici. Faites défiler pour découvrir le projet.</div>
+    </section>
+
+    <div id="chapters"></div>
+
+    <section class="end pj" data-rv="up">
+      <div class="kicker">Projet suivant</div>
+      <h2>Un site pour un vrai client.</h2>
+      <div class="end-btns"><a class="btn btn-white" href="harmony.html">Voir L’Harmony <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a><a class="btn btn-glass" href="xanlite.html">Voir mes expériences pro</a><a class="btn btn-glass" href="index.html">Retour à l’accueil</a></div>
+    </section>
+  </main>
+</div>
+
+<script>
+window.CHAPTERS = [
+ {
+  "n": "01",
+  "lab": "Le sujet",
+  "h": "Un thème, une semaine.",
+  "ps": [
+   "Phyxel est l’un de mes projets de fin d’année de 3e année de bachelor marketing digital à Digital Campus Paris, en 2026. Un projet de groupe, pensé pour tester notre capacité à travailler en équipe, en mode agile et Lean Startup.",
+   "Le jury nous a donné un seul thème : « le physique au cœur du digital ». Pas plus, pas moins. À partir de là, il fallait imaginer une solution digitale, la construire et la présenter en une semaine.",
+   "On est passés par du brainstorming et des ateliers d’idéation avant d’arriver à l’idée de Phyxel."
+  ],
+  "tags": [
+   "Bachelor 3 · Digital Campus",
+   "2026",
+   "Travail en groupe",
+   "Agile",
+   "Lean Startup",
+   "1 semaine"
+  ]
+ },
+ {
+  "n": "02",
+  "lab": "L’idée",
+  "h": "Exister en boutique, sans ouvrir de boutique.",
+  "ps": [
+   "Notre point de départ : comment les marques digitales peuvent-elles créer de la proximité et de la confiance avec leurs clients, alors que l’expérience en ligne reste froide et limitée à un écran ?",
+   "Phyxel connecte les marques e-commerce à des lieux physiques : pop-up stores, showrooms, corners, boutiques éphémères, espaces événementiels. Et plutôt que de lister des espaces, la plateforme recommande ceux qui collent au budget, à la cible et aux objectifs de chaque marque.",
+   "Un projet fictif, sans vrai client, mais l’idée est là."
+  ]
+ },
+ {
+  "n": "03",
+  "lab": "La marketplace",
+  "h": "Deux clients à convaincre.",
+  "ps": [
+   "Une marketplace B2B, c’est deux publics avec des besoins différents. On a construit une proposition de valeur pour chacun."
+  ],
+  "duo": [
+   {
+    "k": "Côté marques",
+    "t": "Tester le physique",
+    "items": [
+     "Trouver un lieu adapté à leur image",
+     "Choisir une durée courte, sans engagement long",
+     "Rencontrer leurs clients en vrai"
+    ]
+   },
+   {
+    "k": "Côté lieux",
+    "t": "Rentabiliser leurs espaces",
+    "items": [
+     "Accueillir de nouvelles marques",
+     "Remplir des espaces vides",
+     "Gagner en visibilité"
+    ]
+   }
+  ]
+ },
+ {
+  "n": "04",
+  "lab": "Gestion de projet",
+  "h": "Partir des données, pas des intuitions.",
+  "ps": [
+   "On a mené le projet en Lean Startup : étude de marché et benchmark, personas, parcours utilisateur et arborescence du site, avant de construire quoi que ce soit.",
+   "Sans profil UX dans l’équipe, on a choisi une approche IA-first : une première version du prototype générée avec Lovable, pour tester vite le parcours plutôt que de soigner le design trop tôt.",
+   "De mon côté, j’ai porté la gestion de projet, le cadrage et la stratégie marketing."
+  ],
+  "tags": [
+   "Étude de marché",
+   "Benchmark",
+   "Personas",
+   "Userflow",
+   "Lovable",
+   "Canva",
+   "Figma",
+   "Vercel"
+  ]
+ },
+ {
+  "n": "05",
+  "lab": "Les tests",
+  "h": "Vérifier chaque hypothèse avec de vrais utilisateurs.",
+  "ps": [
+   "On a écrit sept hypothèses, une par étape du parcours, puis on les a testées avec des panélistes. Chaque session suivait le même protocole : accueil et consentement, sept tâches en autonomie en pensant à voix haute, puis des questions ouvertes sur la confiance et les manques."
+  ],
+  "facts": [
+   "3 panélistes",
+   "7 tâches",
+   "1 parcours complet",
+   "~30 min par test"
+  ],
+  "hyps": [
+   {
+    "k": "H1",
+    "t": "Promesse et création de compte",
+    "x": "Les utilisateurs comprennent la promesse et acceptent de créer un compte."
+   },
+   {
+    "k": "H2",
+    "t": "Onboarding",
+    "x": "Son utilité est comprise, mais certains termes doivent être clarifiés."
+   },
+   {
+    "k": "H3",
+    "t": "Recommandations",
+    "x": "Les lieux proposés sont cohérents avec les besoins exprimés."
+   },
+   {
+    "k": "H4",
+    "t": "Filtres",
+    "x": "Les filtres sont trouvés facilement et utilisés naturellement."
+   },
+   {
+    "k": "H5",
+    "t": "Fiche lieu",
+    "x": "L’essentiel est compris, mais il manque des éléments pour rassurer."
+   },
+   {
+    "k": "H6",
+    "t": "Réservation",
+    "x": "La demande est comprise, mais les utilisateurs veulent un récapitulatif."
+   },
+   {
+    "k": "H7",
+    "t": "Confirmation",
+    "x": "L’envoi est compris, mais la suite manque de visibilité."
+   }
+  ]
+ },
+ {
+  "n": "06",
+  "lab": "Les ajustements",
+  "h": "Ce que les tests ont changé.",
+  "ps": [
+   "Les retours ont directement fait évoluer le produit. Chaque irritant relevé pendant les tests a donné une modification concrète."
+  ],
+  "changes": [
+   {
+    "a": "Landing page trop dense",
+    "b": "Proposition de valeur mise en avant dès le haut de page"
+   },
+   {
+    "a": "Termes flous (« POS », « fitting room »)",
+    "b": "Wording simplifié et traduit"
+   },
+   {
+    "a": "Pas de récapitulatif avant réservation",
+    "b": "Écran de récapitulatif ajouté"
+   },
+   {
+    "a": "Une simple notification après la demande",
+    "b": "Récap, suivi de la demande et e-mail"
+   },
+   {
+    "a": "Score de match sans explication",
+    "b": "Explication du calcul du score"
+   }
+  ]
+ },
+ {
+  "n": "07",
+  "lab": "L’identité",
+  "h": "Une marque simple et forte.",
+  "ps": [
+   "On a créé une identité complète : un logo avec son pixel, une base noir et blanc, et des dégradés bleus pour toute la communication."
+  ],
+  "brand": {
+   "cover": "assets/img/phyxel-cover.webp",
+   "coverAlt": "Couverture de l’identité visuelle Phyxel",
+   "palette": [
+    {
+     "n": "Bleu vif",
+     "h": "#0D58C6"
+    },
+    {
+     "n": "Bleu océan",
+     "h": "#1248A6"
+    },
+    {
+     "n": "Bleu nuit",
+     "h": "#1A2B6B"
+    },
+    {
+     "n": "Bleu clair",
+     "h": "#6F8BEF"
+    },
+    {
+     "n": "Noir",
+     "h": "#141818"
+    },
+    {
+     "n": "Blanc",
+     "h": "#FFFFFF"
+    }
+   ]
+  }
+ },
+ {
+  "n": "08",
+  "lab": "Le lancement",
+  "h": "Un plan sur six mois.",
+  "ps": [
+   "Le dossier final pose toute la mise sur le marché : positionnement, ADN de marque, cibles, objectifs, puis une stratégie de lancement sur six mois. Un plan sur le papier : le projet s’est arrêté au rendu.",
+   "Au programme : des rendez-vous thématiques sur Instagram et LinkedIn, des leviers organiques et payants, et un parcours type pour accompagner chaque marque de la découverte à la réservation."
+  ],
+  "tags": [
+   "Positionnement",
+   "Instagram",
+   "LinkedIn",
+   "Organique",
+   "Payant",
+   "6 mois"
+  ]
+ },
+ {
+  "n": "09",
+  "lab": "Ce que j’en retiens",
+  "h": "Un produit qui répond à un vrai besoin.",
+  "ps": [
+   "Phyxel m’a appris à ne pas construire au feeling : récolter des données, poser des hypothèses, les tester, puis ajuster le produit.",
+   "C’est la logique que je veux retrouver en business B2B : comprendre les enjeux de chaque client avant de lui proposer une solution."
+  ]
+ }
+];
+</script>
+<script src="js/project.js"></script>
+<script src="js/base.js"></script>
+<script src="js/contact.js"></script>
+<script>
+(function () {
+  var f = document.querySelector('.px-frame iframe'), l = document.querySelector('.px-load');
+  if (!f || !l) return;
+  var hide = function () { l.classList.add('off'); };
+  f.addEventListener('load', function () { setTimeout(hide, 800); });
+  setTimeout(hide, 20000); // sécurité
+})();
+</script>
+</body>
+</html>

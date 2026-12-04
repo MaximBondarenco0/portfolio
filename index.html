@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maxim Bondarenco — Portfolio</title>
+<meta name="description" content="Portfolio de Maxim Bondarenco : trois ans en marketing digital, à la recherche d’une alternance Business Developer / Ingénieur d’affaires tech dès septembre 2027.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/mobile.css">
+<script>
+  /* écran de verrouillage : une fois par visite */
+  try { if (sessionStorage.getItem('mb-unlocked')) document.documentElement.classList.add('no-lock'); } catch (e) {}
+</script>
+</head>
+<body class="home">
+
+  <!-- Fonds flous -->
+  <div class="h-bgs" id="bgs" aria-hidden="true"></div>
+  <div class="h-veil" aria-hidden="true"></div>
+
+  <main class="stage" id="stage">
+
+    <!-- Barre du haut -->
+    <div class="h-top glass">
+      <button class="gb r38" data-prev aria-label="Précédent">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+      <button class="gb r38" data-next aria-label="Suivant">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg>
+      </button>
+      <div class="h-url">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg>
+        <span>Maxim Bondarenco<span class="m-hide"> · Portfolio</span></span>
+      </div>
+      <a class="gb r38 m-only" href="#" data-link="linkedin" aria-label="LinkedIn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+      </a>
+      <a class="gb r38" href="#" data-link="cv" aria-label="Mon CV">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"></path><path d="M8 11l4 4 4-4"></path><path d="M5 21h14"></path></svg>
+      </a>
+      <a class="gb r38" href="#contact" data-contact aria-label="Contact">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+      </a>
+    </div>
+
+    <!-- Barre latérale -->
+    <nav class="h-side glass" id="groups" aria-label="Rubriques"></nav>
+
+    <!-- Carrousel -->
+    <div class="h-car" id="cards"></div>
+
+    <!-- Pastille d'info -->
+    <div class="h-info glass">
+      <button class="gb r36" data-prev aria-label="Précédent">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"></path></svg>
+      </button>
+      <div class="h-info-thumb" id="infoThumb"></div>
+      <div class="h-info-txt">
+        <div class="t1" id="infoTitle"></div>
+        <div class="t2" id="infoSub1"></div>
+        <div class="t2" id="infoSub2"></div>
+      </div>
+      <button class="gb r36" data-next aria-label="Suivant">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"></path></svg>
+      </button>
+    </div>
+
+    <div class="h-dots" id="dots"></div>
+
+    <!-- Dock -->
+    <div class="h-dock" id="dock">
+      <div class="h-dock-apps" id="dockApps"></div>
+      <div class="h-dock-sep"></div>
+      <a class="dk dk-ico" href="#" data-link="linkedin" aria-label="LinkedIn" style="background:#0a66c2;color:#fff">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+        <span class="tip">LinkedIn</span>
+      </a>
+      <a class="dk dk-ico" href="#" data-link="cv" aria-label="Mon CV" style="background:#fff;color:#141414">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3v4a1 1 0 0 0 1 1h4"></path><path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2z"></path><path d="M9 13h6"></path><path d="M9 17h6"></path></svg>
+        <span class="tip">Mon CV</span>
+      </a>
+      <a class="dk dk-ico" href="#contact" data-contact aria-label="Me contacter" style="background:linear-gradient(180deg,#4fa8ff 0%,#1d6fe0 100%);color:#fff">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>
+        <span class="tip">Contact</span>
+      </a>
+    </div>
+  </main>
+
+  <!-- Écran de verrouillage -->
+  <div class="lock" id="lock" role="button" tabindex="0" aria-label="Entrer sur le portfolio">
+    <img src="assets/img/new-york.webp" alt="" class="lock-bg">
+    <div class="lock-veil"></div>
+    <div class="lock-in lock-clock">
+      <div class="lock-date" id="lockDate"></div>
+      <div class="lock-time" id="lockTime"></div>
+    </div>
+    <div class="lock-in lock-user">
+      <div class="lock-av"><img src="assets/img/maxim.webp" alt=""></div>
+      <div class="lock-name">Maxim Bondarenco</div>
+      <div class="lock-row">
+        <div class="lock-field"><span id="lockTyped"></span><span class="caret"></span><span class="lock-ph" id="lockPh">Saisir le mot de passe</span></div>
+        <div class="lock-go" id="lockGo">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </div>
+      </div>
+      <div class="lock-skip"><span class="m-hide">Cliquer</span><span class="m-only">Toucher</span> pour passer</div>
+    </div>
+  </div>
+
+<script src="js/base.js"></script>
+<script src="js/contact.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
