@@ -1,0 +1,99 @@
+/* À propos */
+
+.ap-intro {
+  min-height: calc(90vh - 82px * var(--k));
+  display: flex; align-items: center; gap: 64px; padding: 40px 0;
+}
+.ap-intro-txt { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+.ap-intro h1 {
+  margin: 0; font-family: var(--font-title); font-size: clamp(38px, 4vw, 58px);
+  font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; white-space: nowrap;
+}
+.ap-intro p {
+  margin: 0; max-width: 600px; font-size: clamp(18px, 1.6vw, 22px); line-height: 1.6;
+  color: rgba(255,255,255,0.72);
+}
+.ap-intro strong { font-weight: 600; }
+.ap-photo {
+  flex: 0 0 360px; height: 460px; position: relative; border-radius: 32px; overflow: hidden;
+  background: linear-gradient(160deg, #2c3d73 0%, #6a46b0 55%, #e08a6a 100%);
+  border: 1px solid rgba(255,255,255,0.35);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.4), 0 30px 80px rgba(0,0,0,0.45);
+}
+.ap-photo img {
+  position: absolute; left: 0; bottom: 0; width: 100%; height: 420px;
+  object-fit: contain; object-position: 50% 100%;
+}
+.ap-photo-cap {
+  position: absolute; left: 0; right: 0; bottom: 0; padding: 70px 22px 20px;
+  background: linear-gradient(0deg, rgba(6,8,14,0.85) 0%, rgba(6,8,14,0) 100%);
+}
+.ap-photo-cap .n { font-family: var(--font-title); font-size: 24px; font-weight: 700; letter-spacing: -0.02em; }
+.ap-photo-cap .s { margin-top: 4px; font-size: 13.5px; color: rgba(255,255,255,0.75); }
+
+/* Frise */
+.tl-sec { padding: 140px 0 80px; }
+.tl-head { text-align: center; margin-bottom: 70px; }
+.tl-head h2 {
+  margin: 14px 0 0; font-family: var(--font-title); font-size: clamp(36px, 4.5vw, 60px);
+  font-weight: 700; letter-spacing: -0.03em; line-height: 1.05;
+}
+.tl { position: relative; }
+.tl-rail, .tl-fill {
+  position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; margin-left: -1px;
+}
+.tl-rail { background: rgba(255,255,255,0.12); }
+.tl-fill {
+  background: linear-gradient(180deg, #a78bfa 0%, #6366f1 100%);
+  transform-origin: 50% 0; transform: scaleY(0); transition: transform .15s linear;
+}
+.tl-item { position: relative; display: flex; align-items: flex-start; padding-bottom: 70px; }
+.tl-item:last-child { padding-bottom: 0; }
+.tl-col { width: 50%; }
+.tl-col.l { padding-right: 56px; text-align: right; }
+.tl-col.r { padding-left: 56px; }
+
+.tl-card { opacity: 0; transition: opacity 1s var(--ease), transform 1s var(--ease); }
+.tl-col.l .tl-card { transform: translateX(-60px); }
+.tl-col.r .tl-card { transform: translateX(60px); }
+.tl-item.on .tl-card { opacity: 1; transform: none; }
+
+.tl-date { display: flex; align-items: center; gap: 10px; font-size: 14px; font-weight: 700; color: var(--accent); }
+.tl-col.l .tl-date { justify-content: flex-end; }
+.tl-tag { padding: 3px 10px; border-radius: 999px; background: rgba(167,139,250,0.18); color: var(--accent-2); font-size: 11.5px; }
+.tl-t { margin-top: 6px; font-family: var(--font-title); font-size: 28px; font-weight: 700; letter-spacing: -0.02em; }
+.tl-item.exp .tl-t { font-size: 22px; }
+.tl-x { margin-top: 8px; font-size: 16px; line-height: 1.6; color: rgba(255,255,255,0.78); }
+.tl-links { margin-top: 12px; display: flex; flex-wrap: wrap; gap: 8px; }
+.tl-col.l .tl-links { justify-content: flex-end; }
+.tl-links:empty { display: none; }
+.tl-links a {
+  display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 14px; border-radius: 999px;
+  border: 1px solid rgba(167,139,250,0.45); color: var(--accent-2);
+  font-size: 13px; font-weight: 600; text-decoration: none;
+  transition: background .2s ease;
+}
+.tl-links a:hover { color: var(--accent-2); background: rgba(167,139,250,0.12); opacity: 1; }
+.tl-links a span { font-size: 14px; }
+
+.tl-year {
+  font-family: var(--font-title); font-size: 72px; font-weight: 700; line-height: 0.9; letter-spacing: -0.04em;
+  margin-top: -14px; opacity: 0;
+  transition: opacity 1s ease .1s, transform 1s var(--ease) .1s;
+}
+.tl-col.l .tl-year { transform: translateX(40px); }
+.tl-col.r .tl-year { transform: translateX(-40px); }
+.tl-item.on .tl-year { opacity: .9; transform: none; }
+
+.tl-dot {
+  position: absolute; left: 50%; top: 6px;
+  width: 18px; height: 18px; margin-left: -9px; border-radius: 50%;
+  opacity: 0; transform: scale(0);
+  transition: opacity .6s ease .15s, transform .7s cubic-bezier(.3,1.6,.5,1) .15s;
+}
+.tl-item.exp .tl-dot { width: 26px; height: 4px; margin-left: -13px; border-radius: 2px; box-shadow: none !important; }
+.tl-item.on .tl-dot { opacity: 1; transform: scale(1); }
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-card, .tl-year, .tl-dot { transition: none; }
+}

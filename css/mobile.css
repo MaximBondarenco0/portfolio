@@ -1,0 +1,181 @@
+/* ==========================================================
+   Version mobile (≤ 760 px). Le desktop n'est pas touché.
+   ========================================================== */
+.m-only { display: none !important; }
+
+@media (max-width: 760px) {
+  .m-only { display: flex !important; }
+  span.m-only { display: inline !important; }
+  .m-hide, .tb-me { display: none !important; }
+
+  /* ---------- Barre du haut (pages intérieures) ---------- */
+  .topbar-wrap { height: 74px; }
+  .topbar {
+    left: 12px; right: 12px; top: 12px; width: auto; height: 52px;
+    margin-left: 0; transform: none; padding: 0 7px; gap: 6px;
+  }
+  .topbar .tb-back { height: 38px; padding: 0 12px 0 8px; font-size: 13.5px; }
+  .topbar .tb-next { height: 38px; padding: 0 14px; font-size: 13.5px; }
+  .topbar .tb-title { font-size: 13px; gap: 6px; padding: 0 8px; }
+  .topbar .tb-title svg { display: none; }
+
+  /* ---------- Mise en page commune ---------- */
+  .wrap { padding: 0 20px; }
+  .kicker { font-size: 12.5px; }
+  .chap, .chap.pj { padding: 72px 0 8px; gap: 18px; }
+  .chap-side { flex: 1 1 100%; display: flex; align-items: baseline; gap: 14px; }
+  .chap-side .kicker { margin-top: 0; }
+  .chap-num { font-size: 56px; }
+  .chap-body { flex: 1 1 100%; }
+  .chap-body h2 { font-size: 30px; margin-bottom: 16px; }
+  .chap-body p { font-size: 16.5px; line-height: 1.65; }
+  .end, .end.pj { padding: 96px 0 120px !important; gap: 22px; }
+  .end h2 { font-size: 34px; }
+  .end-btns { flex-direction: column; align-items: stretch; width: 100%; }
+  .btn { justify-content: center; height: 52px; }
+  .scroll-hint { font-size: 13px; }
+  .chapnav { bottom: 16px; max-width: calc(100vw - 24px); }
+
+  /* ---------- Héros des projets ---------- */
+  .pj-hero { flex-direction: column; align-items: stretch; min-height: 0; gap: 20px !important; padding: 20px 0 8px; }
+  .pj-hero-txt { display: contents; }
+  .pj-hero > *, .pj-hero-txt > * { order: 2; }
+  .pj-hero .pj-eyebrow, .pj-hero h1, .pj-hero .pj-lead { order: 0; }
+  .pj-hero .pj-video, .pj-hero .sb-phone, .pj-hero .gal { order: 1; align-self: center; margin: 12px 0; }
+  .pj-hero h1, .pj-hero-row h1, html body .oac-hero h1 { font-size: 54px !important; }
+  .pj-lead { font-size: 16.5px; }
+  .pj-eyebrow img { width: 38px; height: 38px; border-radius: 10px; }
+  .pj-video { width: min(280px, 78vw); height: auto; aspect-ratio: 9 / 16; }
+  .pj-site-btn { height: 44px; }
+
+  .pj-hero-col { padding: 24px 0 8px; gap: 24px; }
+  .pj-hero-row { gap: 18px; }
+  .pj-hero-row > .l, .pj-hero-row > .r { flex: 1 1 100%; }
+  .browser { border-radius: 18px; }
+  .browser-bar { height: 40px; gap: 10px; padding: 0 10px; }
+  .browser-dots { display: none; }
+  .browser-url { font-size: 12px; }
+  .browser iframe { height: 68vh; height: 68svh; }
+  .browser-shot { height: auto; aspect-ratio: 4 / 3; }
+  .browser-shot-cta { font-size: 14px; height: 44px; padding: 0 18px; bottom: 22px; }
+
+  /* Blocs */
+  .pj-cards, .pj-checks, .pj-phases, .pj-duo, .pj-hyps, .pj-brand { grid-template-columns: 1fr; }
+  .pj-phases { gap: 28px; }
+  .pj-check-t { font-size: 17.5px; }
+  .pj-card, .pj-duo-card, .pj-box { padding: 22px 20px; }
+  .pj-ch-head { display: none; }
+  .pj-ch { grid-template-columns: 1fr; gap: 6px; padding: 16px 18px; }
+  .pj-ch .arr { justify-content: flex-start; transform: rotate(90deg); width: 20px; }
+  .pj-typo .f1 { font-size: 34px; } .pj-typo .f2 { font-size: 28px; }
+
+  /* OAC */
+  html body .oac-hero { padding: 24px 0 8px; gap: 20px; }
+  html body .oac-row { flex-wrap: wrap; align-items: flex-start; gap: 24px 16px; margin-top: 8px; }
+  html body .oac-row .gal { order: -1; flex: none; width: 100%; }
+  html body .kl-hero .gal { margin-left: 0; }
+  html body .oac-fleet { display: none; }
+
+  /* StudioBook */
+  html body .sb-phone { width: min(320px, 84vw); height: auto; aspect-ratio: 340 / 700; border-radius: 46px; }
+  html body .sb-phone iframe, html body .sb-load { border-radius: 36px; }
+  html body .sb-proto { max-width: none; }
+
+  /* ---------- À propos ---------- */
+  .ap-intro { flex-direction: column; align-items: stretch; min-height: 0; gap: 28px; padding: 24px 0 8px; }
+  .ap-intro h1 { white-space: normal; font-size: 38px; }
+  .ap-intro p { font-size: 17px; }
+  .ap-photo { display: none; } /* photo retirée sur mobile : trop de place */
+  .tl-sec { padding: 80px 0 40px; }
+  .tl-head { margin-bottom: 44px; }
+  .tl-head h2 { font-size: 36px; }
+  .tl-rail, .tl-fill { left: 9px; }
+  .tl-item { flex-direction: column; padding: 0 0 48px 40px; }
+  .tl-col, .tl-col.l, .tl-col.r { width: 100%; padding: 0; text-align: left; }
+  .tl-col:has(.tl-year) { order: -1; }
+  .tl-col.l .tl-date, .tl-col.l .tl-links { justify-content: flex-start; }
+  .tl-col.l .tl-card, .tl-col.r .tl-card { transform: translateX(30px); }
+  .tl-item.on .tl-card { transform: none; }
+  .tl-year { font-size: 40px; margin: 0 0 6px; }
+  .tl-col.l .tl-year, .tl-col.r .tl-year { transform: translateY(10px); }
+  .tl-item.on .tl-year { transform: none; }
+  .tl-year:empty { display: none; }
+  .tl-dot { left: 9px; top: 4px; }
+  .tl-t { font-size: 24px; } .tl-item.exp .tl-t { font-size: 20px; }
+  .tl-x { font-size: 15.5px; }
+}
+
+/* ==========================================================
+   Accueil et résumé (scène) en mobile
+   ========================================================== */
+@media (max-width: 760px) {
+  .home .stage {
+    left: 0; top: 0; width: 100%; height: 100%;
+    transform: none;
+  }
+  .home .h-top {
+    top: 12px; left: 12px; right: 12px; width: auto; transform: none;
+    height: 52px; padding: 0 7px; gap: 6px;
+  }
+  .home .h-top [data-prev], .home .h-top [data-next] { display: none; }
+  .home .h-url { font-size: 13px; margin: 0 2px; gap: 6px; }
+  .home .h-url svg { display: none; }
+  .home .h-side, .home .h-info { display: none; }
+
+  /* Carrousel */
+  .home .h-car { top: 80px; height: calc(100% - 80px - 112px); perspective: 1200px; }
+  .home .cd { width: min(74vw, 330px); height: min(100%, 112vw, 495px); top: calc((100% - min(100%, 112vw, 495px)) / 2); margin-left: calc(min(74vw, 330px) / -2); }
+  .home .cd-in { border-radius: 28px; }
+  .home .cd-top { left: 14px; right: 14px; top: 14px; }
+  .home .cd-cta { height: 34px; padding: 0 12px; font-size: 12.5px; }
+  .home .cd-top .r40 { width: 34px; height: 34px; }
+  .home .cd-bot { padding: 70px 16px 16px; gap: 6px; }
+  .home .cd-title { font-size: 21px; }
+  .home .cd-desc { font-size: 13.5px; line-height: 1.45; }
+  .home .cd-meta { display: none; }
+  .home .chip-side { left: 12px; bottom: 12px; }
+
+  .home .h-dots { top: auto; bottom: 86px; }
+
+  /* Dock : seulement les applis (LinkedIn, CV et contact sont dans la barre du haut) */
+  .home .h-dock { bottom: 14px; gap: 8px; padding: 8px; border-radius: 20px; max-width: calc(100vw - 24px); }
+  .home .h-dock-apps { gap: 8px; }
+  .home .h-dock-sep, .home .h-dock > .dk-ico { display: none; }
+  .home .dk, .home .dk > img { width: 40px; height: 40px; border-radius: 11px; }
+  .home .dk:hover { transform: none; }
+  .home .dk .tip { display: none; }
+  .home .dk .run { bottom: -5px; }
+  .home .sb-logo { font-size: 6px; }
+
+  /* Écran de verrouillage */
+  .lock-clock { top: 13vh; }
+  .lock-date { font-size: 18px; }
+  .lock-time { font-size: 84px; }
+  .lock-user { bottom: 12vh; }
+  .lock-field { width: min(260px, calc(100vw - 90px)); }
+}
+
+/* Petits écrans en hauteur : on retire la ligne d'infos des cartes */
+@media (max-width: 760px) and (max-height: 700px) {
+  .home .cd-meta { display: none; }
+}
+
+/* ---------- Résumé (profil.html) ---------- */
+@media (max-width: 760px) {
+  body.home.profil { height: auto; overflow: visible; overflow-x: hidden; }
+  .profil .stage { position: relative; height: auto; padding: 78px 12px 96px; }
+  .profil .h-top { position: fixed; z-index: 20; }
+  .profil .h-top > a.gb:first-child { padding: 0 12px 0 8px !important; font-size: 13.5px !important; }
+  .profil .pf-grid { position: static; width: auto; height: auto; flex-direction: column; gap: 14px; }
+  .profil .pf-me { width: 100%; height: auto; padding-top: 290px; }
+  .profil .pf-me > img { top: -6px; height: 320px; }
+  .profil .pf-me-in { position: relative; height: auto; padding: 20px; }
+  .profil .pf-col2, .profil .pf-col3 { width: auto; gap: 14px; }
+  .profil .pf-box { padding: 20px; border-radius: 24px; }
+  .profil .pf-search { height: auto; }
+  .profil .pf-chips { flex-wrap: wrap; white-space: normal; margin-top: 6px; }
+  .profil .pf-hob { height: auto; }
+  .profil .tools { grid-template-columns: repeat(3, 1fr); }
+  .profil .tools span { font-size: 11px; padding: 5px 4px; }
+  .profil .h-dock { position: fixed; }
+}

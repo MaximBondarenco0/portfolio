@@ -1,0 +1,69 @@
+/* ==========================================================
+   Galerie du hero : pile de visuels (vidéos / images) + plein écran
+   Réutilisable : <div class="gal" data-gal></div> + window.GALLERY
+   ========================================================== */
+.gal { position: relative; flex: none; display: flex; flex-direction: column; align-items: center; gap: 22px; }
+.gal-stage { position: relative; width: 300px; height: 533px; touch-action: pan-y; }
+.gal-glow { position: absolute; inset: -40px; border-radius: 60px; filter: blur(10px); pointer-events: none;
+  background: radial-gradient(closest-side, var(--gal-glow, rgba(255,255,255,0.14)), rgba(0,0,0,0)); }
+
+.gal-card {
+  position: absolute; inset: 0; padding: 0; margin: 0; border-radius: 34px; overflow: hidden; cursor: pointer;
+  background: #111; border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 30px 80px rgba(0,0,0,0.55);
+  transition: transform .6s var(--ease, cubic-bezier(.2,.8,.2,1)), opacity .45s ease, filter .45s ease;
+  will-change: transform;
+}
+.gal-card video, .gal-card img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.gal-card.on { cursor: zoom-in; }
+.gal-card:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+
+/* pastille « agrandir » sur le visuel actif */
+.gal-zoom {
+  position: absolute; right: 14px; bottom: 14px; width: 36px; height: 36px; border-radius: 50%;
+  display: grid; place-items: center; color: #fff; pointer-events: none;
+  background: rgba(0,0,0,0.38); border: 1px solid rgba(255,255,255,0.25);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+  opacity: 0; transition: opacity .3s;
+}
+.gal-card.on .gal-zoom { opacity: 1; }
+
+.gal-ctrl { display: flex; align-items: center; gap: 14px; }
+.gal-btn {
+  width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; color: #fff;
+  background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.22);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); transition: background .2s;
+}
+.gal-btn:hover { background: rgba(255,255,255,0.18); }
+.gal-snd.is-on { background: #fff; color: #111; border-color: #fff; }
+.gal-count { min-width: 64px; text-align: center; font-size: 13px; font-weight: 600; letter-spacing: 0.04em; color: rgba(255,255,255,0.7); font-variant-numeric: tabular-nums; }
+.gal-count b { color: #fff; }
+
+/* ---------- Plein écran ---------- */
+.gal-lb {
+  position: fixed; inset: 0; z-index: 200; display: flex; align-items: center; justify-content: center;
+  background: rgba(6,6,10,0.86); -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+  opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; touch-action: pan-y;
+}
+.gal-lb.open { opacity: 1; visibility: visible; transition: opacity .3s; }
+.gal-lb-media { position: relative; height: min(88vh, 88svh); aspect-ratio: 9 / 16; max-width: 92vw; border-radius: 26px; overflow: hidden; background: #000;
+  box-shadow: 0 40px 120px rgba(0,0,0,0.7); transform: scale(.96); transition: transform .35s var(--ease, ease); }
+.gal-lb.open .gal-lb-media { transform: none; }
+.gal-lb-media video, .gal-lb-media img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.gal-lb .gal-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 48px; height: 48px; }
+.gal-lb .gal-prev { left: max(20px, calc(50% - min(44vh, 44svh) * 0.5625 - 90px)); }
+.gal-lb .gal-next { right: max(20px, calc(50% - min(44vh, 44svh) * 0.5625 - 90px)); }
+.gal-lb-close { position: absolute; top: 20px; right: 20px; }
+.gal-lb .gal-lb-close { top: 20px; transform: none; width: 44px; height: 44px; }
+.gal-lb .gal-lb-snd { top: 20px; left: 20px; transform: none; width: 44px; height: 44px; }
+.gal-lb .gal-count { position: absolute; bottom: 18px; left: 50%; transform: translateX(-50%); }
+
+@media (max-width: 760px) {
+  .gal { gap: 16px; }
+  .gal-stage { width: min(260px, 66vw); height: auto; aspect-ratio: 9 / 16; }
+  .gal-lb-media { height: auto; width: 100vw; max-width: none; max-height: 84svh; border-radius: 0; }
+  .gal-lb .gal-prev, .gal-lb .gal-next { top: auto; bottom: 10px; transform: none; width: 44px; height: 44px; }
+  .gal-lb .gal-prev { left: 20px; } .gal-lb .gal-next { right: 20px; }
+  .gal-lb .gal-count { bottom: 22px; }
+}
+@media (prefers-reduced-motion: reduce) { .gal-card, .gal-lb-media { transition: none; } }
