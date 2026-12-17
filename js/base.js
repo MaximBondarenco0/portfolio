@@ -4,7 +4,7 @@
 
 /* Liens à compléter (demander à Maxim) */
 window.SITE = {
-  cv: null,        // ex. 'assets/cv-maxim-bondarenco.pdf'
+  cv: 'assets/cv-maxim-bondarenco.pdf',
   linkedin: 'https://www.linkedin.com/in/maxim-bondarenco-185996451/',
   email: 'bondarencomaxim9@gmail.com'
 };
