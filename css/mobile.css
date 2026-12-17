@@ -73,7 +73,7 @@
   html body .oac-hero { padding: 24px 0 8px; gap: 20px; }
   html body .oac-row { flex-wrap: wrap; align-items: flex-start; gap: 24px 16px; margin-top: 8px; }
   html body .oac-row .gal { order: -1; flex: none; width: 100%; }
-  html body .kl-hero .gal { margin-left: 0; }
+  html body .kl-hero .gal, html body .xl-hero .gal { margin: 0; }
   html body .oac-fleet { display: none; }
 
   /* StudioBook */

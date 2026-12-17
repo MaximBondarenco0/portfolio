@@ -76,6 +76,7 @@
       b.innerHTML = soundOn ? I.on : I.off;
       b.setAttribute('aria-label', soundOn ? 'Couper le son' : 'Activer le son');
       b.classList.toggle('is-on', soundOn);
+      b.style.visibility = items[cur].s ? '' : 'hidden'; /* bouton visible seulement si la vidéo a du son */
     });
   }
   function toggleSound() { soundOn = !soundOn; sound(); }
@@ -116,7 +117,7 @@
     setTimeout(function () { if (!lb.classList.contains('open')) box.innerHTML = ''; }, 300);
     layout(); if (lastFocus) lastFocus.focus();
   }
-  function step(d) { cur = (cur + d + n) % n; showLb(); layout(); var v = cards[cur].querySelector('video'); if (v) v.pause(); }
+  function step(d) { cur = (cur + d + n) % n; showLb(); layout(); sound(); var v = cards[cur].querySelector('video'); if (v) v.pause(); }
   lb.querySelector('.gal-lb-close').addEventListener('click', closeLb);
   lb.querySelector('.gal-snd').addEventListener('click', toggleSound);
   lb.querySelector('.gal-prev').addEventListener('click', function () { step(-1); });

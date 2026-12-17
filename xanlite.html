@@ -13,8 +13,11 @@
 <link rel="stylesheet" href="css/base.css">
 <link rel="stylesheet" href="css/contact.css">
 <link rel="stylesheet" href="css/project.css">
+<link rel="stylesheet" href="css/gallery.css">
 <link rel="stylesheet" href="css/mobile.css">
 <style>
+.xl-hero { gap: 150px; }
+.xl-hero .gal { margin-right: 110px; }
 :root { --accent:#ff8b8b; --num-stroke:1.5px rgba(255,139,139,0.4); --tag-bg:rgba(255,255,255,0.08); --tag-bd:rgba(255,139,139,0.3); --tag-ink:#ffc2c2; --card-top:rgba(255,107,107,0.45); --card-ibg:rgba(255,107,107,0.12); --card-iink:#ffb0b0; }
 
 </style>
@@ -37,14 +40,14 @@
   </div>
 
   <main class="wrap">
-    <section class="pj-hero">
+    <section class="pj-hero xl-hero">
       <div class="pj-hero-txt">
         <div class="pj-eyebrow hin" style="animation-delay:.1s"><img src="assets/img/xanlite-icone.webp" alt=""><span class="kicker">Expérience pro · Alternance</span></div>
         <h1 class="hin" style="animation-delay:.2s"><span style="color:#e2001a">X</span>anlite<br>Group</h1>
         <p class="pj-lead hin" style="animation-delay:.35s">Assistant digital &amp; e-commerce chez une marque française d’éclairage LED. Arrivé pour les réseaux sociaux, j’ai touché à tous les aspects du digital et monté en compétences sur chacun. Aujourd’hui, je gère <strong>l’e-commerce et le digital</strong>, avec nos prestataires.</p>
         <div class="scroll-hint hin" style="animation-delay:.7s;margin-top:12px"><span class="bob"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></span>Faites défiler pour découvrir l’histoire</div>
       </div>
-      <div class="pj-video hin" style="animation-delay:.35s"><div class="glow" style="background:radial-gradient(closest-side, rgba(226,0,26,0.16), rgba(0,0,0,0))"></div><div class="frame" style="background:#1a0607"><video src="assets/video/xanlite.mp4" muted autoplay loop playsinline preload="metadata"></video></div></div>
+      <div class="gal hin" data-gal style="animation-delay:.35s;--gal-glow:rgba(226,0,26,0.16)"></div>
     </section>
 
     <div id="chapters"></div>
@@ -148,6 +151,22 @@ window.CHAPTERS = [
  }
 ];
 </script>
+<script>
+window.GALLERY = [
+ { v: 'assets/video/xanlite.mp4', p: 'assets/img/xanlite/xanlite-00.webp' },
+ { v: 'assets/video/xanlite-01.mp4', p: 'assets/img/xanlite/xanlite-01.webp', s: true },
+ { v: 'assets/video/xanlite-02.mp4', p: 'assets/img/xanlite/xanlite-02.webp' },
+ { v: 'assets/video/xanlite-03.mp4', p: 'assets/img/xanlite/xanlite-03.webp', s: true },
+ { v: 'assets/video/xanlite-04.mp4', p: 'assets/img/xanlite/xanlite-04.webp' },
+ { v: 'assets/video/xanlite-05.mp4', p: 'assets/img/xanlite/xanlite-05.webp' },
+ { v: 'assets/video/xanlite-06.mp4', p: 'assets/img/xanlite/xanlite-06.webp' },
+ { v: 'assets/video/xanlite-07.mp4', p: 'assets/img/xanlite/xanlite-07.webp' },
+ { v: 'assets/video/xanlite-08.mp4', p: 'assets/img/xanlite/xanlite-08.webp' },
+ { v: 'assets/video/xanlite-09.mp4', p: 'assets/img/xanlite/xanlite-09.webp' },
+ { v: 'assets/video/xanlite-10.mp4', p: 'assets/img/xanlite/xanlite-10.webp' }
+];
+</script>
+<script src="js/gallery.js"></script>
 <script src="js/project.js"></script>
 <script src="js/base.js"></script>
 <script src="js/contact.js"></script>
