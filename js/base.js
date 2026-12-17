@@ -108,10 +108,12 @@ window.SITE = {
 
   /* ---------- Lien « Mentions légales » en bas des pages (sauf accueil) ---------- */
   function addLegalFoot() {
-    if (document.body.classList.contains('home') || /mentions-legales/.test(location.pathname)) return;
-    var page = document.querySelector('.page') || document.body;
+    if (/mentions-legales/.test(location.pathname)) return;
+    /* Pages plein écran (accueil, résumé) : lien fixé dans un coin, sans ajouter de scroll */
+    var fixed = document.body.classList.contains('home');
+    var page = fixed ? document.body : (document.querySelector('.page') || document.body);
     var f = document.createElement('footer');
-    f.className = 'legal-foot';
+    f.className = fixed ? 'legal-foot legal-fixed' : 'legal-foot';
     f.innerHTML = '<a href="mentions-legales.html">Mentions légales et confidentialité</a>';
     page.appendChild(f);
   }

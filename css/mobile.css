@@ -179,3 +179,11 @@
   .profil .tools span { font-size: 11px; padding: 5px 4px; }
   .profil .h-dock { position: fixed; }
 }
+
+/* Lien mentions légales sur mobile */
+@media (max-width: 760px) {
+  /* Accueil : sous la barre du haut (le bas est pris par le dock) */
+  body.home:not(.profil) .legal-foot.legal-fixed { top: 72px; bottom: auto; right: 18px; }
+  /* Résumé : la page défile sur mobile, le lien va en bas, au-dessus du dock */
+  body.profil .legal-foot.legal-fixed { position: relative; right: auto; bottom: auto; z-index: 2; text-align: center; padding: 4px 20px 96px; }
+}

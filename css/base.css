@@ -225,3 +225,8 @@ button { font-family: inherit; }
 .legal-foot a { color: rgba(255,255,255,0.5); text-decoration: none; }
 .legal-foot a:hover { color: rgba(255,255,255,0.85); text-decoration: underline; text-underline-offset: 3px; }
 body:has(.chapnav) .legal-foot { padding-bottom: 96px; }
+.legal-foot.legal-fixed {
+  position: fixed; right: 16px; bottom: 12px; z-index: 60; padding: 0;
+  font-size: 11px; text-align: right;
+}
+.legal-foot.legal-fixed a { color: rgba(255,255,255,0.45); }
