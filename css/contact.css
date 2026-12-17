@@ -78,3 +78,5 @@ textarea.cin { height: auto; padding: 12px 14px; line-height: 1.5; resize: none;
   .ct-pop { padding: 26px 20px; border-radius: 26px; }
   .ct-row { flex-direction: column; }
 }
+.ct-legal { font-size: 11.5px; color: rgba(255, 255, 255, 0.5); }
+.ct-legal a { color: rgba(255, 255, 255, 0.7); text-underline-offset: 2px; }

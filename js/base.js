@@ -106,7 +106,18 @@ window.SITE = {
     upd();
   }
 
+  /* ---------- Lien « Mentions légales » en bas des pages (sauf accueil) ---------- */
+  function addLegalFoot() {
+    if (document.body.classList.contains('home') || /mentions-legales/.test(location.pathname)) return;
+    var page = document.querySelector('.page') || document.body;
+    var f = document.createElement('footer');
+    f.className = 'legal-foot';
+    f.innerHTML = '<a href="mentions-legales.html">Mentions légales et confidentialité</a>';
+    page.appendChild(f);
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    addLegalFoot();
     wireLinks();
     initReveal();
     initChapNav();

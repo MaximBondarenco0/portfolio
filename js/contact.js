@@ -33,6 +33,7 @@
             '<button class="cbtn" type="submit">Envoyer</button>' +
           '</form>' +
           '<div class="ct-alt">Ou directement : <button type="button" class="ct-copy">' + MAIL + '</button> <span class="ct-hint"></span></div>' +
+          '<div class="ct-legal">Vos données servent uniquement à vous répondre. <a href="mentions-legales.html#confidentialite">En savoir plus</a></div>' +
         '</div>' +
         '<div class="ct-sent-view">' +
           '<div class="ct-thanks">Merci pour votre message ! Je vous réponds très vite.</div>' +

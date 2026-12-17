@@ -216,3 +216,12 @@ button { font-family: inherit; }
 .btn-white:hover { color: #0b0d14; }
 .btn-glass { background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.3); color: #fff; }
 .btn-glass:hover { background: rgba(255,255,255,0.22); }
+
+/* ---------- Lien mentions légales (pied de page, ajouté par base.js) ---------- */
+.legal-foot {
+  position: relative; z-index: 1; text-align: center; padding: 0 20px 34px;
+  font-size: 13px;
+}
+.legal-foot a { color: rgba(255,255,255,0.5); text-decoration: none; }
+.legal-foot a:hover { color: rgba(255,255,255,0.85); text-decoration: underline; text-underline-offset: 3px; }
+body:has(.chapnav) .legal-foot { padding-bottom: 96px; }
